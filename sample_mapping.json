@@ -1,0 +1,34 @@
+{
+  "header_aliases": {
+    "empleado": ["empleado", "nombre", "nombre empleado", "employee", "employee name"],
+    "numero_empleado": ["num empleado", "no empleado", "id empleado", "employee id"],
+    "departamento": ["departamento", "department"],
+    "periodo": ["periodo", "pay period", "periodo de pago"],
+    "fecha": ["fecha", "date"]
+  },
+  "metadata_patterns": {
+    "empleado": [
+      "(?i)empleado\\s*[:\\-]\\s*(.+)",
+      "(?i)nombre\\s*(?:del\\s+empleado)?\\s*[:\\-]\\s*(.+)"
+    ],
+    "numero_empleado": [
+      "(?i)(?:num(?:ero)?|no\\.?|id)\\s*empleado\\s*[:\\-]\\s*([A-Z0-9\\-]+)"
+    ],
+    "periodo": [
+      "(?i)periodo(?:\\s+de\\s+pago)?\\s*[:\\-]\\s*(.+)"
+    ],
+    "fecha": [
+      "(?i)fecha\\s*[:\\-]\\s*(.+)"
+    ]
+  },
+  "table_column_aliases": {
+    "concepto": ["concepto", "descripcion", "description"],
+    "horas": ["horas", "hrs", "hours"],
+    "cantidad": ["cantidad", "qty", "quantity"],
+    "tarifa": ["tarifa", "rate"],
+    "devengado": ["devengado", "ingresos", "earnings", "amount"],
+    "deduccion": ["deduccion", "deducciones", "deduction"]
+  },
+  "skip_rows_if_contains": ["total", "subtotal", "pagina", "page"]
+}
+
